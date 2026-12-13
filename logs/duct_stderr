@@ -1,0 +1,40 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:39:14,381 [    INFO] Validating 8 files
+2026-12-13 06:39:30,607 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:30,611 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:30,731 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:31,161 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:31,415 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:31,600 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:32,084 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:32,342 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:39:58,242 [    INFO] [1/8] sub-815152/sub-815152_ses-ecephys-815152-2025-08-13-15-41-58_ecephys.nwb: 6 issues
+2026-12-13 06:39:59,856 [    INFO] [2/8] sub-817334/sub-817334_ses-ecephys-817334-2025-09-03-15-10-35_ecephys.nwb: 6 issues
+2026-12-13 06:40:00,806 [    INFO] [3/8] sub-810532/sub-810532_ses-ecephys-810532-2025-09-18-14-29-13_ecephys.nwb: 6 issues
+2026-12-13 06:40:02,056 [    INFO] [4/8] sub-816308/sub-816308_ses-ecephys-816308-2025-08-20-15-24-06_ecephys.nwb: 6 issues
+2026-12-13 06:40:09,915 [    INFO] [5/8] sub-813810/sub-813810_ses-ecephys-813810-2025-08-05-14-28-23_ecephys.nwb: 6 issues
+2026-12-13 06:42:26,622 [    INFO] [6/8] sub-817335/sub-817335_ses-ecephys-817335-2025-08-27-14-46-51_ecephys.nwb: 6 issues
+2026-12-13 06:42:48,136 [    INFO] [7/8] sub-816305/sub-816305_ses-ecephys-816305-2025-09-04-14-41-47_ecephys.nwb: 6 issues
+2026-12-13 06:42:49,607 [    INFO] [8/8] sub-810531/sub-810531_ses-ecephys-810531-2025-09-17-15-14-30_ecephys.nwb: 5 issues
+2026-12-13 06:42:50,606 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 55
+By severity:
+  WARNING: 47
+  INFO: 8
+By validator:
+  nwbinspector: 47
+  dandi: 8
+By standard:
+  N/A: 47
+  DANDI-LAYOUT: 8
+2026-12-13 06:42:50,606 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.39.12Z-4134.log
+2026-12-13 06:42:51,164 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.42.51Z-7995.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
